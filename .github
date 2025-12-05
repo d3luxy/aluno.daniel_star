@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tripas à Moda do Porto – Solar do Senhor da Pedra</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #faf7f2;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background: #8c4b26;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        h2 {
+            color: #8c4b26;
+        }
+        .foto {
+            width: 100%;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        footer {
+            background: #8c4b26;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tripas à Moda do Porto</h1>
+    <p>Restaurante Solar do Senhor da Pedra</p>
+</header>
+
+<section>
+    <img src="imagem-do-prato.jpg" alt="Tripas à Moda do Porto" class="foto">
+
+    <h2>O Prato Mais Tradicional do Porto</h2>
+    <p>
+        No <strong>Solar do Senhor da Pedra</strong>, as <strong>Tripas à Moda do Porto</strong> 
+        são preparadas seguindo a tradição portuense, com ingredientes selecionados e um 
+        tempero que respeita a receita original. O resultado é um prato rico, 
+        aromático e cheio de história.
+    </p>
+
+    <h2>Ingredientes e Sabor</h2>
+    <p>
+        A receita combina tripas, feijão branco, enchidos, cenoura e especiarias, 
+        cozinhadas lentamente para garantir uma textura macia e um sabor profundo. 
+        É um prato que representa a alma da gastronomia nortenha.
+    </p>
+
+    <h2>Por que experimentar?</h2>
+    <ul>
+        <li>Receita tradicional portuense</li>
+        <li>Preparação artesanal</li>
+        <li>Sabor intenso e autêntico</li>
+        <li>Ambiente acolhedor no Solar do Senhor da Pedra</li>
+    </ul>
+
+    <h2>Visite-nos</h2>
+    <p>
+        Venha saborear este prato icónico e descobrir o melhor da culinária do Porto 
+        num ambiente familiar e acolhedor.
+    </p>
+</section>
+
+<footer>
+    © 2025 – Solar do Senhor da Pedra | Gastronomia Tradicional Portuguesa
+</footer>
+
+</body>
+</html>
